@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi, I'm Perrine ✨ 
 
-<!--
-**cltdperrine/cltdperrine** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior full-stack developer based in Bayonne, France.
 
-Here are some ideas to get you started:
+I completed my DWWM certification at AFEC Bayonne. My final project, **Automne Pâtisserie**, is a full-stack e-commerce app: JWT authentication, REST API with Node/Express, PostgreSQL database, React frontend deployed on Vercel.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎯 Starting a CDA (Concepteur Développeur d'Applications) apprenticeship in September 2026 — actively looking for the company to do it with.
+
+---
+
+🛠️ **Current stack**
+JavaScript · React · Node.js / Express · PostgreSQL · Git
+
+📚 **Currently deepening**
+Next.js · Backend architecture · Authentication patterns
+
+📍 Bayonne, France — open to alternance opportunities starting September 2026
