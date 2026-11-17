@@ -9,7 +9,4 @@ I completed my DWWM certification at AFEC Bayonne. My final project, **Automne P
 🛠️ **Current stack**
 JavaScript · React · Node.js / Express · PostgreSQL · Git
 
-📚 **Currently deepening**
-Next.js · Backend architecture · Authentication patterns
-
 📍 Bayonne, France — open to opportunities
