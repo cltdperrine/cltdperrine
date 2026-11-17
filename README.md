@@ -1,4 +1,4 @@
-## Hi, I'm Perrine ✨ 
+## Hi, I'm Perrine 
 
 Junior full-stack developer based in Bayonne, France.
 
@@ -6,7 +6,7 @@ I completed my DWWM certification at AFEC Bayonne. My final project, **Automne P
 
 ---
 
-🛠️ **Current stack**
+**Current stack**
 JavaScript · React · Node.js / Express · PostgreSQL · Git
 
-📍 Bayonne, France — open to opportunities
+Bayonne, France — open to opportunities
